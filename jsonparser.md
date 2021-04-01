@@ -45,13 +45,10 @@ subType기준으로 4가지 경우가 있다.
 3. 다음 인덱스의 값 - Object value를 이용해서 `objectPropertyValueNode`를 생성
 
     #### - Object value array,object 경우
-
-    ​1. open처럼 재귀 후 반환된 node를 `objectPropertyNode.value.propValue`에 넣어준다.
+	1. open처럼 재귀 후 반환된 node를 `objectPropertyNode.value.propValue`에 넣어준다.
     2. 현재콜스택 부모 노드의 child에 완성된  `objectPropertyNode`를 넣어준다.
     3. 반환된 `skipIndex`만큼 index를 더해준다.
-
     #### - 단순한 값일 경우
-
     1. Object value 노드를 만들어 `objectPropertyNode.value.propValue`에 넣어준다.
     2. 현재콜스택 부모 노드의 child에 완성된  `objectPropertyNode`를 넣어준다.
     3. Object value 하나만 추가로 처리했으니 i+1 해준다.
@@ -59,4 +56,5 @@ subType기준으로 4가지 경우가 있다.
 ### 그 외 일반적인 값일 때 
 
 현재콜스택 부모 노드의 child에 현재 값의 노드를 넣어준다. (`{ type, value }`)  
+
 
