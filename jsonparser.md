@@ -47,7 +47,7 @@ subType기준으로 4가지 경우가 있다.
     #### - Object value array,object 경우
 	1. open처럼 재귀 후 반환된 node를 `objectPropertyNode.value.propValue`에 넣어준다.
     2. 현재콜스택 부모 노드의 child에 완성된  `objectPropertyNode`를 넣어준다.
-    3. 반환된 `skipIndex`만큼 index를 더해준다.
+    3. 반환된 `skipIndex+1`만큼 index를 더해준다.
     #### - 단순한 값일 경우
     1. Object value 노드를 만들어 `objectPropertyNode.value.propValue`에 넣어준다.
     2. 현재콜스택 부모 노드의 child에 완성된  `objectPropertyNode`를 넣어준다.
